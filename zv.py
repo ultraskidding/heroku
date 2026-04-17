@@ -25,7 +25,7 @@ class ZOV(loader.Module):
         if not self.active:
             return
     
-        raw: str = message.text or message.caption
+        raw: str = message.text or (message.caption or "")
         if not raw or raw.startswith('.'):
             return
 
