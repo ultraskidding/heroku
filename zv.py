@@ -31,7 +31,7 @@ class ZOV(loader.Module):
 
         new = (
             raw
-            .replace("з", "Z").replace("о", "O").replace("в", "V")
+            .replace("з", "Z").replace("С", "Z").replace("о", "O").replace("в", "V")
             .replace("и", "i").replace("З", "Z").replace("О", "O")
             .replace("В", "V").replace("И", "i")
         )
