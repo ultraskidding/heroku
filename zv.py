@@ -6,8 +6,7 @@ from .. import loader, utils
 @loader.tds
 class ZOV(loader.Module):
     """ZV mode"""
-    strings = {"name": "ZV"}
-    strings_ru = {"name": "ZV", "switched": "ZV режим {}!!!!"}
+    strings = {"name": "ZV", "switched": "ZV режим {}!!!!"}
     active = False
 
     @loader.command(
